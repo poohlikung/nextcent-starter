@@ -6,6 +6,8 @@ import Navbar from './components/Navbar'
 import Header from './components/header'
 import Clients from './components/Clients'
 import Community from './components/Community'
+import PixelGrade from './components/PixelGrade'
+import Stats from './components/Stats'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -15,6 +17,8 @@ function App() {
       <Header/>
       <Clients></Clients>
       <Community/>
+      <PixelGrade/>
+      <Stats/>
     </>
   )
 }
