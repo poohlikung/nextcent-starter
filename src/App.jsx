@@ -4,6 +4,8 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import Navbar from './components/Navbar'
 import Header from './components/header'
+import Clients from './components/Clients'
+import Community from './components/Community'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -11,6 +13,8 @@ function App() {
     <>
       <Navbar/>
       <Header/>
+      <Clients></Clients>
+      <Community/>
     </>
   )
 }
