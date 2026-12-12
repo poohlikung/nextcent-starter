@@ -11,6 +11,8 @@ import Stats from './components/Stats'
 import How from './components/How'
 import Meet from './components/Meet'
 import Article from './components/Article'
+import Demo from './components/Demo'
+import Footer from './components/Footer'
 
 
 function App() {
@@ -27,6 +29,8 @@ function App() {
       <How/>
       <Meet/>
       <Article/>
+      <Demo/>
+      <Footer/>
     </>
   )
 }
