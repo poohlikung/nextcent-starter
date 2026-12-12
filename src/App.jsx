@@ -8,6 +8,11 @@ import Clients from './components/Clients'
 import Community from './components/Community'
 import PixelGrade from './components/PixelGrade'
 import Stats from './components/Stats'
+import How from './components/How'
+import Meet from './components/Meet'
+import Article from './components/Article'
+
+
 function App() {
   const [count, setCount] = useState(0)
 
@@ -19,6 +24,9 @@ function App() {
       <Community/>
       <PixelGrade/>
       <Stats/>
+      <How/>
+      <Meet/>
+      <Article/>
     </>
   )
 }
